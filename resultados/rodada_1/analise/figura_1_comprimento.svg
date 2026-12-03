@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" font-family="Arial, Helvetica, sans-serif" role="img">
+<desc>Tempo total por abordagem: mediana e quartis entre sementes.</desc>
+<rect width="760" height="460" fill="#ffffff"/>
+<line x1="72" x2="740" y1="390.0" y2="390.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="394.0" text-anchor="end" fill="#52514e" font-size="12" >0</text>
+<line x1="72" x2="740" y1="330.4" y2="330.4" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="334.4" text-anchor="end" fill="#52514e" font-size="12" >2,5</text>
+<line x1="72" x2="740" y1="270.8" y2="270.8" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="274.8" text-anchor="end" fill="#52514e" font-size="12" >5</text>
+<line x1="72" x2="740" y1="211.2" y2="211.2" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="215.2" text-anchor="end" fill="#52514e" font-size="12" >7,5</text>
+<line x1="72" x2="740" y1="151.6" y2="151.6" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="155.6" text-anchor="end" fill="#52514e" font-size="12" >10</text>
+<line x1="72" x2="740" y1="92.0" y2="92.0" stroke="#e6e5e0" stroke-width="1"/>
+<text x="64.0" y="96.0" text-anchor="end" fill="#52514e" font-size="12" >12,5</text>
+<line x1="72" x2="740" y1="390" y2="390" stroke="#8a8983" stroke-width="1"/>
+<text x="155.5" y="408.0" text-anchor="middle" fill="#52514e" font-size="12" >3</text>
+<text x="322.5" y="408.0" text-anchor="middle" fill="#52514e" font-size="12" >5</text>
+<text x="489.5" y="408.0" text-anchor="middle" fill="#52514e" font-size="12" >8</text>
+<text x="656.5" y="408.0" text-anchor="middle" fill="#52514e" font-size="12" >12</text>
+<polyline points="137.5,358.4 304.5,321.2 471.5,273.6 638.5,207.2" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="137.5" x2="137.5" y1="373.7" y2="342.3" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="137.5" cy="358.4" r="4.5" fill="#ffffff" stroke="#2a78d6" stroke-width="2"><title>NumPy, esquerda→direita | 3: mediana 1,32, quartis 0,68 a 2,00</title></circle>
+<line x1="304.5" x2="304.5" y1="342.8" y2="302.9" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="304.5" cy="321.2" r="4.5" fill="#ffffff" stroke="#2a78d6" stroke-width="2"><title>NumPy, esquerda→direita | 5: mediana 2,89, quartis 1,98 a 3,65</title></circle>
+<line x1="471.5" x2="471.5" y1="301.4" y2="229.5" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="471.5" cy="273.6" r="4.5" fill="#ffffff" stroke="#2a78d6" stroke-width="2"><title>NumPy, esquerda→direita | 8: mediana 4,88, quartis 3,72 a 6,73</title></circle>
+<line x1="638.5" x2="638.5" y1="252.8" y2="115.3" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="638.5" cy="207.2" r="4.5" fill="#ffffff" stroke="#2a78d6" stroke-width="2"><title>NumPy, esquerda→direita | 12: mediana 7,67, quartis 5,75 a 11,52</title></circle>
+<polyline points="146.5,367.1 313.5,360.3 480.5,352.5 647.5,335.0" fill="none" stroke="#2a78d6" stroke-width="2"/>
+<line x1="146.5" x2="146.5" y1="374.7" y2="350.9" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="146.5" cy="367.1" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"><title>NumPy, ordem ótima (multi_dot) | 3: mediana 0,96, quartis 0,64 a 1,64</title></circle>
+<line x1="313.5" x2="313.5" y1="369.4" y2="344.3" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="313.5" cy="360.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"><title>NumPy, ordem ótima (multi_dot) | 5: mediana 1,25, quartis 0,87 a 1,92</title></circle>
+<line x1="480.5" x2="480.5" y1="359.5" y2="343.6" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="480.5" cy="352.5" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"><title>NumPy, ordem ótima (multi_dot) | 8: mediana 1,57, quartis 1,28 a 1,94</title></circle>
+<line x1="647.5" x2="647.5" y1="348.5" y2="308.3" stroke="#2a78d6" stroke-width="1.5" opacity="0.65"/>
+<circle cx="647.5" cy="335.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"><title>NumPy, ordem ótima (multi_dot) | 12: mediana 2,31, quartis 1,74 a 3,42</title></circle>
+<polyline points="155.5,365.5 322.5,359.9 489.5,350.9 656.5,329.6" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<line x1="155.5" x2="155.5" y1="371.0" y2="356.1" stroke="#1baf7a" stroke-width="1.5" opacity="0.65"/>
+<polygon points="155.5,360.0 160.7,369.3 150.3,369.3" fill="#1baf7a" stroke="#1baf7a" stroke-width="2"><title>CuPy, ordem ótima | 3: mediana 1,03, quartis 0,80 a 1,42</title></polygon>
+<line x1="322.5" x2="322.5" y1="366.3" y2="351.1" stroke="#1baf7a" stroke-width="1.5" opacity="0.65"/>
+<polygon points="322.5,354.4 327.7,363.7 317.3,363.7" fill="#1baf7a" stroke="#1baf7a" stroke-width="2"><title>CuPy, ordem ótima | 5: mediana 1,26, quartis 0,99 a 1,63</title></polygon>
+<line x1="489.5" x2="489.5" y1="355.7" y2="341.6" stroke="#1baf7a" stroke-width="1.5" opacity="0.65"/>
+<polygon points="489.5,345.4 494.7,354.7 484.3,354.7" fill="#1baf7a" stroke="#1baf7a" stroke-width="2"><title>CuPy, ordem ótima | 8: mediana 1,64, quartis 1,44 a 2,03</title></polygon>
+<line x1="656.5" x2="656.5" y1="336.6" y2="318.2" stroke="#1baf7a" stroke-width="1.5" opacity="0.65"/>
+<polygon points="656.5,324.1 661.7,333.4 651.3,333.4" fill="#1baf7a" stroke="#1baf7a" stroke-width="2"><title>CuPy, ordem ótima | 12: mediana 2,54, quartis 2,24 a 3,01</title></polygon>
+<polyline points="164.5,362.6 331.5,349.1 498.5,330.7 665.5,300.2" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="164.5" x2="164.5" y1="372.4" y2="357.0" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="160.3" y="358.4" width="8.4" height="8.4" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, esquerda→direita | 3: mediana 1,15, quartis 0,74 a 1,38</title></rect>
+<line x1="331.5" x2="331.5" y1="359.8" y2="344.1" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="327.3" y="344.9" width="8.4" height="8.4" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, esquerda→direita | 5: mediana 1,72, quartis 1,27 a 1,93</title></rect>
+<line x1="498.5" x2="498.5" y1="342.6" y2="314.2" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="494.3" y="326.5" width="8.4" height="8.4" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, esquerda→direita | 8: mediana 2,49, quartis 1,99 a 3,18</title></rect>
+<line x1="665.5" x2="665.5" y1="320.2" y2="263.2" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="661.3" y="296.0" width="8.4" height="8.4" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, esquerda→direita | 12: mediana 3,77, quartis 2,93 a 5,32</title></rect>
+<polyline points="173.5,362.4 340.5,361.7 507.5,353.9 674.5,336.6" fill="none" stroke="#eb6834" stroke-width="2"/>
+<line x1="173.5" x2="173.5" y1="373.2" y2="351.2" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="169.3" y="358.2" width="8.4" height="8.4" fill="#eb6834" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, ordem ótima | 3: mediana 1,16, quartis 0,71 a 1,63</title></rect>
+<line x1="340.5" x2="340.5" y1="368.5" y2="350.9" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="336.3" y="357.5" width="8.4" height="8.4" fill="#eb6834" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, ordem ótima | 5: mediana 1,19, quartis 0,90 a 1,64</title></rect>
+<line x1="507.5" x2="507.5" y1="361.1" y2="343.2" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="503.3" y="349.7" width="8.4" height="8.4" fill="#eb6834" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, ordem ótima | 8: mediana 1,51, quartis 1,21 a 1,96</title></rect>
+<line x1="674.5" x2="674.5" y1="347.4" y2="318.9" stroke="#eb6834" stroke-width="1.5" opacity="0.65"/>
+<rect x="670.3" y="332.4" width="8.4" height="8.4" fill="#eb6834" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, ordem ótima | 12: mediana 2,24, quartis 1,79 a 2,98</title></rect>
+<line x1="72.0" x2="106.0" y1="18" y2="18" stroke="#2a78d6" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="89.0" cy="18.0" r="4.5" fill="#ffffff" stroke="#2a78d6" stroke-width="2"><title>NumPy, esquerda→direita</title></circle>
+<text x="114.0" y="22.0" text-anchor="start" fill="#0b0b0b" font-size="12" >NumPy, esquerda→direita</text>
+<line x1="406.0" x2="440.0" y1="18" y2="18" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="423.0" cy="18.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="2"><title>NumPy, ordem ótima (multi_dot)</title></circle>
+<text x="448.0" y="22.0" text-anchor="start" fill="#0b0b0b" font-size="12" >NumPy, ordem ótima (multi_dot)</text>
+<line x1="72.0" x2="106.0" y1="40" y2="40" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="89.0,34.5 94.2,43.8 83.8,43.8" fill="#1baf7a" stroke="#1baf7a" stroke-width="2"><title>CuPy, ordem ótima</title></polygon>
+<text x="114.0" y="44.0" text-anchor="start" fill="#0b0b0b" font-size="12" >CuPy, ordem ótima</text>
+<line x1="406.0" x2="440.0" y1="40" y2="40" stroke="#eb6834" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="418.8" y="35.8" width="8.4" height="8.4" fill="#ffffff" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, esquerda→direita</title></rect>
+<text x="448.0" y="44.0" text-anchor="start" fill="#0b0b0b" font-size="12" >TCCuBLAS, esquerda→direita</text>
+<line x1="72.0" x2="106.0" y1="62" y2="62" stroke="#eb6834" stroke-width="2"/>
+<rect x="84.8" y="57.8" width="8.4" height="8.4" fill="#eb6834" stroke="#eb6834" stroke-width="2"><title>TCCuBLAS, ordem ótima</title></rect>
+<text x="114.0" y="66.0" text-anchor="start" fill="#0b0b0b" font-size="12" >TCCuBLAS, ordem ótima</text>
+<text x="18.0" y="241.0" text-anchor="middle" fill="#0b0b0b" font-size="13" transform="rotate(-90 18 241.0)">Tempo total (ms)</text>
+<text x="406.0" y="448.0" text-anchor="middle" fill="#0b0b0b" font-size="13" >Número de matrizes na cadeia (dimensões 32–1024)</text>
+</svg>

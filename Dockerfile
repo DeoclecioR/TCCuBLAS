@@ -34,7 +34,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # ---------------------------------------------------------------------------
 WORKDIR /app
 COPY requirements.txt .
-RUN pip3 install --no-cache-dir --upgrade pip \
+RUN pip3 install --no-cache-dir pip==26.3 \
     && pip3 install --no-cache-dir -r requirements.txt
 
 # ---------------------------------------------------------------------------
@@ -48,10 +48,16 @@ COPY . .
 # que o Python (tccublas.py) carrega via ctypes.
 # Passamos a arquitetura da GPU como variavel, para o nvcc gerar codigo correto.
 # ---------------------------------------------------------------------------
-RUN make CUDA_ARCH=${CUDA_ARCH}
+# Os fontes recebem a hora do conteiner antes da compilacao, para o make nao achar
+# que algo ja esta compilado (o relogio do WSL2 pode estar atrasado em relacao ao do
+# computador de onde os arquivos vieram). O Makefile embute na biblioteca o resumo
+# dos fontes (versao_fontes.h, gerado com o python3), que o benchmark confere.
+RUN find . -type f -exec touch {} + && make CUDA_ARCH=${CUDA_ARCH}
 
 # ---------------------------------------------------------------------------
-# Comando padrao: executa o harness de benchmark. Os resultados sao gravados em
-# /app/resultados (montado como volume pelo docker-compose.yml).
+# Comando padrao: executa o benchmark e gera as tabelas e os graficos. Tudo e
+# gravado em /app/resultados (montado como volume pelo docker-compose.yml).
+# A analise roda tambem quando alguma medicao falha ou esta incorreta (codigo 1
+# do benchmark), e o conteiner termina com esse codigo.
 # ---------------------------------------------------------------------------
-CMD ["python3", "auxiliares/run_benchmarks.py"]
+CMD ["sh", "-c", "r=0; python3 auxiliares/run_benchmarks.py || r=$?; if [ $r -le 1 ]; then python3 auxiliares/analisar_resultados.py || r=1; fi; exit $r"]

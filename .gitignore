@@ -7,6 +7,7 @@
 *.exe
 build/
 tccublas
+versao_fontes.h
 
 # Matrizes geradas (regeneraveis com auxiliares/gerar_matrizes_txt.py)
 matriz_*.txt

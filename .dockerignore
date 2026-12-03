@@ -7,6 +7,7 @@
 **/*.exp
 **/*.exe
 build/
+versao_fontes.h
 
 # Matrizes geradas (podem ter dezenas de MB)
 **/matriz_*.txt
