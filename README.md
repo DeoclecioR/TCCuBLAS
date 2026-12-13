@@ -9,7 +9,6 @@ matrizes** `A1·A2·…·An` escolhendo a **ordem ótima de parentização por p
 dinâmica**: a ordem é calculada no host, as matrizes são enviadas à GPU uma única vez,
 os produtos parciais ficam na GPU e só o resultado final volta.
 
-
 ## Estrutura
 
 | Arquivo | Função |
@@ -20,6 +19,10 @@ os produtos parciais ficam na GPU e só o resultado final volta.
 | `tccublas_cli.cu` | Programa de linha de comando para executar a biblioteca
 | `Makefile` | Compila a biblioteca e o executável (Windows e Linux) |
 | `compilar_windows.bat` | No Windows, localiza o MSVC e chama o `Makefile` |
+
+
+*Se o seu intuito é reutilizar a biblioteca pule para: https://github.com/DeoclecioR/TCCuBLAS#usar-a-tccublas-em-outro-projeto*
+
 
 
 **PARA FINS DE REPRODUÇÃO DOS RESULTADOS**
