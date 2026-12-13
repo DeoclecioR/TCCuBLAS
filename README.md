@@ -54,7 +54,7 @@ Softwares e suas versões para **reprodução dos resultados**
 
 **OBSERVAÇÕES**
 
-- **Não funciona com CUDA 13 em diante, para fins de reprodução.**
+- **Não funciona com CUDA 13 em diante, para fins de reprodução dos resultados utilizados na monografia.**
 - Ele removeu o suporte à arquitetura Pascal (`sm_61`), e o `nvcc` não compila para a GTX 1050 Ti.
 
 - **No Windows, o `nvcc` só compila com o MSVC** (o MinGW não compila instruções CUDA).
