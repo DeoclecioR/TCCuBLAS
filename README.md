@@ -212,6 +212,38 @@ python auxiliares/teste_binding.py
 ```
 
 
+## Como rodar o benchmark e dependências Python
+
+O benchmark (`auxiliares/run_benchmarks.py`) compara, sobre as mesmas cadeias de
+matrizes, NumPy, CuPy e a TCCuBLAS (com a ordem ótima e, para isolar o efeito da
+parentização, também da esquerda para a direita) e grava um CSV por semente de dimensões
+(`resultados/benchmarks_semente_01.csv` … `_30.csv`; valores das matrizes sempre com a semente 42) e
+`resultados/ambiente.txt` (GPU, driver e versões usadas). Use um ambiente virtual
+com as versões fixadas (Python 3.12 no Windows; o CuPy não tem pacote para o 3.15):
+
+**Execute o powershell/CMD na pasta raiz**
+```bash
+  py -3.12 -m venv .venv   #Cria o .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt #Instala as dependências
+  .\.venv\Scripts\python.exe auxiliares\run_benchmarks.py #Executa os benchmarks entre as bibliotecas
+```
+**Os dois primeiros comandos são separados. O script pode ser executado de qualquer pasta, e a TCCuBLAS precisa estar compilada.**
+
+## Executar com Docker
+
+Não precisa de Python nem de CUDA instalados no computador, só do driver NVIDIA e
+do Docker (Docker Desktop com WSL2 no Windows; no Linux, Docker Engine com o NVIDIA
+Container Toolkit). Dentro desta pasta:
+
+```bash
+docker compose up --build
+```
+
+A imagem (CUDA 12.3.1, Ubuntu 22.04, Python 3.10) compila a biblioteca e roda o
+benchmark. Os resultados aparecem em `resultados/` nesta pasta. Para outra GPU,
+altere `CUDA_ARCH` em `docker-compose.yml` (o padrão é `sm_61`, a GTX 1050 Ti).
+
+
 
 
 ## Usar a TCCuBLAS em outro projeto
@@ -275,10 +307,6 @@ serem definidos localmente em vez de importados da DLL), ligando `-lcublas`.
 
 
 
-
-
-
-
 **API (resumo):**
 
 | Função | O que faz |
@@ -318,7 +346,6 @@ serem definidos localmente em vez de importados da DLL), ligando `-lcublas`.
   (carga de kernels do cuBLAS) que *não* entra nos tempos reportados.
 
 
-
 ### A partir de Python
 
 Copie para uma pasta do seu projeto: `tccublas.py` e a biblioteca compilada
@@ -355,44 +382,13 @@ print(r.shape, tempos["custo_mults"], tccublas.parentizacao([a, b, c]))
   chamada. `pico_memoria_device()` é da thread que chama.
 
 
-
-## Como rodar o benchmark e dependências Python
-
-O benchmark (`auxiliares/run_benchmarks.py`) compara, sobre as mesmas cadeias de
-matrizes, NumPy, CuPy e a TCCuBLAS (com a ordem ótima e, para isolar o efeito da
-parentização, também da esquerda para a direita) e grava um CSV por semente de dimensões
-(`resultados/benchmarks_semente_01.csv` … `_30.csv`; valores das matrizes sempre com a semente 42) e
-`resultados/ambiente.txt` (GPU, driver e versões usadas). Use um ambiente virtual
-com as versões fixadas (Python 3.12 no Windows; o CuPy não tem pacote para o 3.15):
-
-**Execute o powershell/CMD na pasta raiz**
-```bash
-  py -3.12 -m venv .venv   #Cria o .venv
-  .\.venv\Scripts\python.exe -m pip install -r requirements.txt #Instala as dependências
-  .\.venv\Scripts\python.exe auxiliares\run_benchmarks.py #Executa os benchmarks entre as bibliotecas
-```
-**Os dois primeiros comandos são separados. O script pode ser executado de qualquer pasta, e a TCCuBLAS precisa estar compilada.**
-
-## Executar com Docker
-
-Não precisa de Python nem de CUDA instalados no computador, só do driver NVIDIA e
-do Docker (Docker Desktop com WSL2 no Windows; no Linux, Docker Engine com o NVIDIA
-Container Toolkit). Dentro desta pasta:
-
-```bash
-docker compose up --build
-```
-
-A imagem (CUDA 12.3.1, Ubuntu 22.04, Python 3.10) compila a biblioteca e roda o
-benchmark. Os resultados aparecem em `resultados/` nesta pasta. Para outra GPU,
-altere `CUDA_ARCH` em `docker-compose.yml` (o padrão é `sm_61`, a GTX 1050 Ti).
-
 ## Problemas comuns
 
 | Erros observados | Soluções |
 
 | **nvcc: command not found / não é reconhecido** | CUDA fora do `PATH` (reabra o terminal) ou toolkit não instalado |
 | **nvcc fatal: Unsupported gpu architecture 'compute_61** | CUDA 13 instalado; use CUDA 12.x |
+
 | **nvcc error : 'cudafe++' died with status 0xC0000409** (Windows) | MSVC novo demais (toolset 14.5x); instale o v143 14.36-17.6 |
 | **Cannot find compiler 'cl.exe'** (Windows) | Compile pelo `compilar_windows.bat`, não direto pelo `mingw32-make` |
 | **Erro de DLL ao abrir `tccublas.exe`** | A pasta `bin` do CUDA não está no `PATH` (`cublas64_12.dll`) |
