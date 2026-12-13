@@ -21,7 +21,7 @@ os produtos parciais ficam na GPU e só o resultado final volta.
 | `compilar_windows.bat` | No Windows, localiza o MSVC e chama o `Makefile` |
 
 
-*Se o seu intuito é reutilizar a biblioteca pule para: https://github.com/DeoclecioR/TCCuBLAS#usar-a-tccublas-em-outro-projeto*
+*Se o seu intuito é reutilizar a biblioteca em outro projeto pule para: https://github.com/DeoclecioR/TCCuBLAS#usar-a-tccublas-em-outro-projeto*
 
 
 
